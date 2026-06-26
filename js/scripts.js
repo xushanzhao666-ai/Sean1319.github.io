@@ -1,4 +1,4 @@
-// ==============================
+﻿// ==============================
 // Core Initialization
 // ==============================
 document.addEventListener('DOMContentLoaded', () => {
@@ -61,7 +61,7 @@ function initNavigation() {
 // Typing Effect
 function initTypingEffect() {
     const el = document.getElementById('typedName');
-    const names = ['你的名字', 'Your Name'];
+    const names = ['牧星'];
     let i = 0, ci = 0, del = false;
     
     function type() {
