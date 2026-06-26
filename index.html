@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - 个人网站</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">首页</a>
+                <a href="#about" class="nav-link">关于</a>
+                <a href="#skills" class="nav-link">技能</a>
+                <a href="#projects" class="nav-link">项目</a>
+                <a href="#experience" class="nav-link">经历</a>
+                <a href="#contact" class="nav-link">联系</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+                    </svg>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-aos>欢迎来到我的个人空间</div>
+            <h1 class="hero-title" data-aos>
+                <span class="hello-text">你好，我是</span>
+                <span class="name-text" id="typedName"></span>
+                <span class="cursor">|</span>
+            </h1>
+            <p class="hero-subtitle" data-aos>全栈开发 · 设计 · 创造</p>
+            <p class="hero-desc" data-aos>热衷于构建优雅、高效的数字化产品，用代码创造价值</p>
+            <div class="hero-actions" data-aos>
+                <a href="#projects" class="btn btn-primary">查看作品</a>
+                <a href="#contact" class="btn btn-outline">联系我</a>
+            </div>
+            <div class="hero-social" data-aos>
+                <a href="#" class="social-link" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="微博">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.739 5.443zm-1.2-8.456c-3.212.394-5.318 2.535-4.694 4.717.1.347.277.617.501.829.198.154.421.259.657.307.252.052.506.041.739-.03.259-.078.472-.225.613-.418.14-.188.204-.403.184-.618-.02-.206-.107-.383-.246-.5-.189-.16-.243-.393-.14-.584.107-.2.404-.293.67-.207.406.133.69.395.824.715.123.296.116.585-.017.803-.144.236-.175.507-.097.77.08.266.259.485.5.613.391.207.86.102 1.159-.273.404-.511.502-1.331.222-1.832-.145-.26-.352-.458-.603-.567-.25-.108-.513-.12-.739-.05-.239.077-.44.218-.579.398-.131.171-.217.363-.255.555-.044.224.036.433.218.565.135.098.214.261.168.418-.047.156-.218.238-.392.184-.26-.081-.463-.255-.562-.484-.08-.181-.053-.36.07-.484.112-.114.15-.27.09-.427-.05-.122-.146-.213-.273-.255-.176-.059-.328.003-.433.136-.278.354-.358.878-.18 1.17.1.163.247.28.421.334.185.057.378.014.542-.129.129-.113.149-.27.045-.399-.071-.088-.08-.201-.023-.304.059-.107.183-.145.293-.089.116.059.189.172.17.295-.016.096.016.179.082.22.063.038.14.03.193-.024.043-.041.08-.095.102-.159.122-.347-.084-.694-.463-.793-.202-.053-.402-.012-.563.01-.208.028-.357.11-.471.219-.206.197-.269.487-.135.75.129.255.384.397.637.359.129-.02.247-.075.342-.157.087-.075.143-.172.16-.278.018-.114-.023-.222-.105-.293-.108-.094-.147-.248-.076-.384.078-.148.263-.218.408-.156.142.061.21.229.138.378-.03.062-.024.128.018.177.038.044.093.058.145.037.04-.016.07-.048.086-.089.027-.073.089-.122.162-.116.076.007.127.069.115.145-.028.18-.144.332-.31.413-.16.078-.333.083-.484.024-.275-.107-.403-.404-.271-.673.12-.242.394-.359.622-.268.171.069.274.231.234.402-.03.127.017.244.113.31.084.058.192.064.273.015.067-.041.107-.112.102-.188-.005-.063.023-.115.07-.136.045-.02.093-.004.112.044.021.051.017.108-.007.152-.09.172-.262.276-.449.268-.177-.008-.326-.117-.36-.286-.025-.126-.112-.222-.223-.254-.126-.037-.255.023-.299.143-.04.111.007.225.107.283.052.03.089.086.077.147-.014.072-.08.115-.151.094-.138-.04-.242-.153-.27-.293-.029-.145.039-.281.167-.34.148-.068.323-.03.398.098.056.095.155.144.262.127.11-.017.185-.103.173-.209-.008-.072-.05-.132-.112-.161-.039-.018-.059-.058-.045-.099.011-.033.038-.055.069-.056.02 0 .038.01.047.028.024.046.059.08.104.096.094.034.174-.038.192-.12.016-.075-.021-.142-.088-.162-.135-.04-.247-.108-.317-.196-.089-.112-.119-.245-.078-.36.047-.133.174-.216.316-.208.148.009.272.1.305.24.02.084.084.143.168.152.084.01.159-.039.183-.118.02-.065-.007-.128-.064-.156-.038-.018-.066-.055-.066-.097 0-.044.03-.081.073-.088.081-.015.157.016.198.075.07.101.085.237.034.36-.065.159-.221.259-.395.254-.108-.003-.208-.046-.283-.12a.453.453 0 01-.113-.192zm5.282-2.518c-.129.052-.258.098-.388.14-1.288.413-2.622.654-3.987.722-.35.018-.611-.225-.614-.549 0-.3.231-.538.554-.553 1.243-.062 2.455-.281 3.627-.661.134-.043.272-.081.414-.115.349-.083.684.156.744.539.057.37-.153.683-.469.804.039-.012.08-.023.119-.039v.003z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="邮箱">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>向下滚动</span>
+        </div>
+    </section>    <!-- About -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos>
+                <span class="section-number">01</span>
+                <h2 class="section-title">关于我</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image" data-aos>
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            <span>添加照片</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos>
+                    <h3 class="about-greeting">以代码为笔，绘数字世界</h3>
+                    <p class="about-text">你好！我是一名充满热情的全栈开发者，专注于构建高质量的 Web 应用和数字化产品。拥有多年跨领域开发经验，从前端交互到后端架构，从数据库设计到部署运维，我致力于用技术解决实际问题，创造有价值的数字体验。</p>
+                    <p class="about-text">我相信优秀的软件不仅仅是功能的堆砌，更是用户体验与工程美学的平衡。在工作之余，我喜欢探索新技术、参与开源项目，并乐于分享知识。</p>
+                    <div class="about-stats">
+                        <div class="stat-item"><span class="stat-number" data-target="5">0</span><span class="stat-label">年经验</span></div>
+                        <div class="stat-item"><span class="stat-number" data-target="50">0</span><span class="stat-label">+ 项目</span></div>
+                        <div class="stat-item"><span class="stat-number" data-target="30">0</span><span class="stat-label">+ 客户</span></div>
+                        <div class="stat-item"><span class="stat-number" data-target="99">0</span><span class="stat-label">% 满意度</span></div>
+                    </div>
+                    <a href="#" class="btn btn-primary">下载简历</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-aos>
+                <span class="section-number">02</span>
+                <h2 class="section-title">技能栈</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos>
+                    <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                    <h3>前端开发</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>React / Vue</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>TypeScript</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>HTML / CSS</span><span>95%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos>
+                    <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+                    <h3>后端开发</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>Node.js</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div></div>
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>Python</span><span>82%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div></div>
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>Go</span><span>75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos>
+                    <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+                    <h3>DevOps &amp; 工具</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>Docker / K8s</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>AWS / 云服务</span><span>78%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div></div>
+                        <div class="skill-bar-item"><div class="skill-bar-header"><span>CI/CD</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-aos>
+                <span class="section-number">03</span>
+                <h2 class="section-title">精选项目</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-filter" data-aos>
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="web">Web 应用</button>
+                <button class="filter-btn" data-filter="mobile">移动端</button>
+                <button class="filter-btn" data-filter="ai">AI / 数据</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web" data-aos>
+                    <div class="project-thumb"><div class="project-thumb-placeholder" style="background:linear-gradient(135deg,#667eea,#764ba2);"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="project-overlay"><a href="#" class="project-link">查看详情</a></div></div>
+                    <div class="project-info"><span class="project-tag">Web 应用</span><h3>电商管理系统</h3><p>全功能电商后台管理系统，支持商品管理、订单跟踪、数据分析仪表盘</p><div class="project-tech"><span>React</span><span>Node.js</span><span>MongoDB</span></div></div>
+                </div>
+                <div class="project-card" data-category="mobile" data-aos>
+                    <div class="project-thumb"><div class="project-thumb-placeholder" style="background:linear-gradient(135deg,#f093fb,#f5576c);"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div><div class="project-overlay"><a href="#" class="project-link">查看详情</a></div></div>
+                    <div class="project-info"><span class="project-tag">移动端</span><h3>健康追踪 App</h3><p>跨平台健康管理应用，集成运动记录、饮食分析、睡眠监测等功能</p><div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Dart</span></div></div>
+                </div>
+                <div class="project-card" data-category="ai" data-aos>
+                    <div class="project-thumb"><div class="project-thumb-placeholder" style="background:linear-gradient(135deg,#4facfe,#00f2fe);"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M12 2a4 4 0 014 4 4 4 0 01-4 4 4 4 0 01-4-4 4 4 0 014-4z"/><path d="M16 22v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="17" cy="14" r="3"/><circle cx="20" cy="17" r="2"/></svg></div><div class="project-overlay"><a href="#" class="project-link">查看详情</a></div></div>
+                    <div class="project-info"><span class="project-tag">AI / 数据</span><h3>智能客服系统</h3><p>基于 NLP 的智能客服解决方案，支持多轮对话、意图识别、知识库管理</p><div class="project-tech"><span>Python</span><span>TensorFlow</span><span>FastAPI</span></div></div>
+                </div>
+                <div class="project-card" data-category="web" data-aos>
+                    <div class="project-thumb"><div class="project-thumb-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7);"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div><div class="project-overlay"><a href="#" class="project-link">查看详情</a></div></div>
+                    <div class="project-info"><span class="project-tag">Web 应用</span><h3>实时协作平台</h3><p>在线实时协作编辑平台，支持多人同时编辑、评论、版本控制</p><div class="project-tech"><span>WebSocket</span><span>Next.js</span><span>PostgreSQL</span></div></div>
+                </div>
+                <div class="project-card" data-category="ai" data-aos>
+                    <div class="project-thumb"><div class="project-thumb-placeholder" style="background:linear-gradient(135deg,#fa709a,#fee140);"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><div class="project-overlay"><a href="#" class="project-link">查看详情</a></div></div>
+                    <div class="project-info"><span class="project-tag">AI / 数据</span><h3>数据分析平台</h3><p>可视化数据分析平台，支持拖拽式报表、实时数据流处理</p><div class="project-tech"><span>Apache Spark</span><span>Vue</span><span>D3.js</span></div></div>
+                </div>
+                <div class="project-card" data-category="mobile" data-aos>
+                    <div class="project-thumb"><div class="project-thumb-placeholder" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb);"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div><div class="project-overlay"><a href="#" class="project-link">查看详情</a></div></div>
+                    <div class="project-info"><span class="project-tag">移动端</span><h3>旅行社交应用</h3><p>旅行者社交平台，支持行程规划、地点打卡、社区分享</p><div class="project-tech"><span>React Native</span><span>GraphQL</span><span>AWS</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header" data-aos>
+                <span class="section-number">04</span>
+                <h2 class="section-title">工作经历</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline" data-aos>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - 至今</div>
+                    <div class="timeline-content"><h3>高级全栈工程师</h3><h4>某科技有限公司</h4><p>负责核心产品架构设计与开发，带领 5 人团队完成多个重要项目交付。</p><div class="timeline-tags"><span>微服务</span><span>架构设计</span><span>团队管理</span></div></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021 - 2023</div>
+                    <div class="timeline-content"><h3>全栈开发者</h3><h4>某互联网公司</h4><p>参与多个 B 端 SaaS 产品研发，从前端到后端全链路开发与优化。</p><div class="timeline-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2019 - 2021</div>
+                    <div class="timeline-content"><h3>前端工程师</h3><h4>某创业公司</h4><p>负责公司产品前端架构搭建与核心模块开发，推动前端工程化建设。</p><div class="timeline-tags"><span>Vue</span><span>TypeScript</span><span>Webpack</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos>
+                <span class="section-number">05</span>
+                <h2 class="section-title">联系方式</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos>
+                    <h3>与我取得联系</h3>
+                    <p>无论你是想合作项目、招聘人才，还是单纯交流技术，都欢迎随时联系我！</p>
+                    <div class="contact-details">
+                        <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><div><span class="contact-label">邮箱</span><span class="contact-value">hello@example.com</span></div></div>
+                        <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><span class="contact-label">位置</span><span class="contact-value">中国 · 北京</span></div></div>
+                        <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><div><span class="contact-label">电话</span><span class="contact-value">+86 138-0000-0000</span></div></div>
+                        <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg><div><span class="contact-label">GitHub</span><span class="contact-value">github.com/yourname</span></div></div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-aos>
+                    <div class="form-group"><input type="text" class="form-input" placeholder="你的姓名" required></div>
+                    <div class="form-group"><input type="email" class="form-input" placeholder="你的邮箱" required></div>
+                    <div class="form-group"><input type="text" class="form-input" placeholder="主题"></div>
+                    <div class="form-group"><textarea class="form-input form-textarea" placeholder="想说的话..." rows="5" required></textarea></div>
+                    <button type="submit" class="btn btn-primary btn-submit">发送消息<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 <strong>Portfolio</strong>. All rights reserved.</p>
+                <div class="footer-links"><a href="#">隐私政策</a><a href="#">服务条款</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
